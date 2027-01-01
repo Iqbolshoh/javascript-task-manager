@@ -2,32 +2,37 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>App — TaskNova</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
-  <div class="logo">✨ TaskNova</div>
+  <a class="logo" href="index.html">✨ TaskNova</a>
   <nav>
     <a href="index.html">Home</a>
+    <a href="app.html" aria-current="page">App</a>
     <a href="about.html">About</a>
     <a href="features.html">Features</a>
-    <a href="app.html">App</a>
     <a href="contact.html">Contact</a>
   </nav>
 </header>
 
-<section class="app">
+<section id="app" class="card">
   <h2>📋 Task Manager</h2>
 
-  <input id="taskInput" placeholder="Write task">
-  <button onclick="addTask()">Add</button>
+  <form class="input-box" id="taskForm">
+    <input id="taskInput" placeholder="Enter your task..." maxlength="200" autocomplete="off" aria-label="New task">
+    <button type="submit">Add</button>
+  </form>
 
   <ul id="taskList"></ul>
 </section>
 
-<footer>© 2026 TaskNova</footer>
+<footer>
+  <p>© 2026 TaskNova. Built for productivity 🚀</p>
+</footer>
 
 <script src="script.js"></script>
 </body>
