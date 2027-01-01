@@ -26,13 +26,14 @@ Plain **HTML, CSS and JavaScript**. No build step, no install. ⚡
 
 ## ✨ Features
 
-- ➕ **Add a task** from the input field with the **Add** button; empty input is ignored.
+- ➕ **Add a task** with the **Add** button or the **Enter** key; empty input is ignored.
 - ✅ **Mark as done** by clicking a task: it gets crossed out and dimmed. Click again to undo.
 - ❌ **Delete** any task with its **X** button.
-- 💾 **Saved in `localStorage`:** the list survives a reload and is shared by the home page and the app page.
-- 🏠 **Landing page** with a hero section and the workspace card right below it.
-- 📄 **Extra pages:** About, Features, App and Contact.
-- 🌙 **Dark gradient theme** with a blurred sticky header and glass-style card.
+- 💾 **Saved in `localStorage`:** the list survives a reload and is shared by the home page and the app page. A damaged saved value never breaks the page.
+- 🔒 **Safe rendering:** task text is always shown as plain text, typed HTML never runs.
+- 🏠 **Landing page** with a hero section; **Get Started** jumps to the workspace card.
+- 📄 **Five pages** with one shared header: Home, App, About, Features and Contact (the current page is highlighted).
+- 📱 **Responsive** from 390 px phones to wide desktops, in a dark gradient theme with a blurred sticky header and glass-style cards.
 
 ## 📸 Screenshots
 
@@ -42,20 +43,28 @@ Plain **HTML, CSS and JavaScript**. No build step, no install. ⚡
 | :---: | :---: |
 | ![Home](./screenshots/desktop-index.webp) | ![Home with tasks](./screenshots/desktop-index-tasks.webp) |
 
-| App page (same saved list) | About page |
+| App page (empty) | App page (same saved list) |
 | :---: | :---: |
-| ![App page](./screenshots/desktop-app-tasks.webp) | ![About page](./screenshots/desktop-about.webp) |
+| ![App page empty](./screenshots/desktop-app.webp) | ![App page with tasks](./screenshots/desktop-app-tasks.webp) |
+
+| About | Features | Contact |
+| :---: | :---: | :---: |
+| ![About](./screenshots/desktop-about.webp) | ![Features](./screenshots/desktop-features.webp) | ![Contact](./screenshots/desktop-contact.webp) |
 
 ### 📱 Mobile (390 px)
 
-| Home | Home with tasks |
-| :---: | :---: |
-| <img src="./screenshots/mobile-index.webp" alt="Mobile home" width="260"> | <img src="./screenshots/mobile-index-tasks.webp" alt="Mobile home with tasks" width="260"> |
+| Home | Home with tasks | App, typing a task |
+| :---: | :---: | :---: |
+| <img src="./screenshots/mobile-index.webp" alt="Mobile home" width="240"> | <img src="./screenshots/mobile-index-tasks.webp" alt="Mobile home with tasks" width="240"> | <img src="./screenshots/mobile-app-typing.webp" alt="Mobile app typing" width="240"> |
+
+| About | Features | Contact |
+| :---: | :---: | :---: |
+| <img src="./screenshots/mobile-about.webp" alt="Mobile about" width="240"> | <img src="./screenshots/mobile-features.webp" alt="Mobile features" width="240"> | <img src="./screenshots/mobile-contact.webp" alt="Mobile contact" width="240"> |
 
 ## 🧭 How to Use
 
 1. ✍️ Type a task into **Enter your task...**.
-2. ➕ Press **Add**. The task appears in the list.
+2. ➕ Press **Add** or **Enter**. The task appears in the list.
 3. ✅ Click the task text to mark it done (click again to undo).
 4. ❌ Press **X** to delete it.
 5. 🔁 Reload the page or open **App**: the same list is still there.
@@ -83,7 +92,7 @@ javascript-task-manager/
 ├── about.html      # About page
 ├── features.html   # Feature list
 ├── contact.html    # Contact page
-├── style.css       # Dark theme, header, hero, card and list styles
+├── style.css       # Dark theme, header, hero, cards, list and mobile styles
 ├── script.js       # Tasks state, localStorage, add / toggle / delete
 ├── screenshots/    # README images (WebP)
 ├── LICENSE
@@ -95,7 +104,7 @@ javascript-task-manager/
 | Technology | Purpose |
 | --- | --- |
 | 🧱 HTML5 | Page structure |
-| 🎨 CSS3 | Dark gradient theme, glass card, sticky header |
+| 🎨 CSS3 | Dark gradient theme, glass cards, sticky header, responsive rules |
 | ⚙️ Vanilla JavaScript | Task logic and rendering |
 | 💾 localStorage API | Keeping tasks in the browser |
 
